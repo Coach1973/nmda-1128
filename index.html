@@ -91,10 +91,10 @@ section{padding:96px 0}
 .gallery-bar .rec{color:#FF8A6B;display:flex;gap:8px;align-items:center}
 .gallery-bar .rec::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--rec)}
 .tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.tile{position:relative;border-radius:12px;overflow:hidden;background:var(--night-2);aspect-ratio:5/4}
-.tile img{width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.tile{position:relative;border-radius:12px;overflow:hidden;background:var(--night-2);display:flex;flex-direction:column}
+.tile img{width:100%;aspect-ratio:5/4;object-fit:cover;object-position:50% 22%}
 .tile.talking{outline:3px solid #F5B83D;outline-offset:-3px}
-.tile .tag{position:absolute;left:8px;bottom:8px;background:rgba(10,14,24,.78);color:#fff;font-size:20px;line-height:1.3;padding:4px 10px;border-radius:8px}
+.tile .tag{position:static;background:var(--night-2);color:#fff;font-size:20px;line-height:1.3;padding:8px 10px;text-align:center}
 .gallery-foot{display:flex;justify-content:center;gap:10px;padding-top:12px}
 .gallery-foot .leave{background:#B8320F;color:#fff}
 .gallery-foot span{font-size:20px;color:var(--muted-night);background:var(--night-2);border-radius:8px;padding:4px 12px}
@@ -320,7 +320,7 @@ footer{background:var(--ink);color:var(--paper);padding:56px 0 40px}
       <div class="tiles">
         <div class="tile talking"><img src="images/sp-wu.webp" alt="大樹教練吳大樹" width="600" height="600"><span class="tag">大樹執董</span></div>
         <div class="tile"><img src="images/sp-zhang.webp" alt="李文財名譽理事長" width="750" height="1000"><span class="tag">李文財</span></div>
-        <div class="tile"><img src="images/sp-li.webp" alt="張嘉仁顧問" width="244" height="240"><span class="tag">張嘉仁</span></div>
+        <div class="tile"><img src="images/sp-li.webp" alt="張嘉仁顧問" width="348" height="388"><span class="tag">張嘉仁</span></div>
         <div class="tile"><img src="images/sp-roger.webp" alt="羅爵 Roger" width="640" height="782"><span class="tag">Roger 羅爵</span></div>
       </div>
       <div class="gallery-foot"><span>麥克風</span><span>視訊</span><span>聊天室</span><span class="leave">離開</span></div>
@@ -377,7 +377,7 @@ footer{background:var(--ink);color:var(--paper);padding:56px 0 40px}
       <div class="row warm"><div class="tc">13:15–13:30<small>預備進場</small></div><div class="ph zoom"><img src="images/zoom-logo.svg" alt="Zoom" width="70" height="26"></div><div><h3>開放進場・測試聲音與畫面</h3><p>點報名後收到的 Zoom 連結進入，改好顯示名稱，等待開始。</p></div><span class="len">15 分</span></div>
       <div class="row"><div class="tc">13:30–14:10<small>第 1 段</small></div><img src="images/sp-wu.webp" alt="大樹執董" width="600" height="600" loading="lazy"><div><h3>大樹執董：如何經營社群</h3><p>吳大樹｜大樹教育顧問創辦人、BNI 大台南南區執行董事</p></div><span class="len">40 分</span></div>
       <div class="row"><div class="tc">14:10–14:30<small>第 2 段</small></div><img src="images/sp-zhang.webp" alt="李文財" width="750" height="1000" loading="lazy"><div><h3>李文財：政府補助的種類</h3><p>高雄市創新創業協會名譽理事長、信保基金顧問</p></div><span class="len">20 分</span></div>
-      <div class="row"><div class="tc">14:30–15:10<small>第 3 段</small></div><img src="images/sp-li.webp" alt="張嘉仁" width="244" height="240" loading="lazy"><div><h3>張嘉仁：申請研發創新的資格</h3><p>愛斯奎科技管理顧問工作室創辦人、APIAA 認證產業分析師</p></div><span class="len">40 分</span></div>
+      <div class="row"><div class="tc">14:30–15:10<small>第 3 段</small></div><img src="images/sp-li.webp" alt="張嘉仁" width="348" height="388" loading="lazy"><div><h3>張嘉仁：申請研發創新的資格</h3><p>愛斯奎科技管理顧問工作室創辦人、APIAA 認證產業分析師</p></div><span class="len">40 分</span></div>
       <div class="row"><div class="tc">15:10–15:25<small>第 4 段</small></div><img src="images/sp-roger.webp" alt="Roger 羅爵" width="640" height="782" loading="lazy"><div><h3>Roger：加入會員資格和大禮包</h3><p>中華新媒體影音發展協會創會長／副理事長</p></div><span class="len">15 分</span></div>
       <div class="row warm"><div class="tc">15:25–15:30<small>收尾</small></div><img src="images/nmda-logo.webp" alt="協會標誌" width="256" height="256" loading="lazy"><div><h3>協會展望・線上合照</h3><p>分享中華新媒體影音發展協會接下來的方向，一起開鏡頭截圖留念。</p></div><span class="len">5 分</span></div>
     </div>
@@ -429,7 +429,7 @@ footer{background:var(--ink);color:var(--paper);padding:56px 0 40px}
       </article>
 
       <article class="sp">
-        <div class="sp-head"><img src="images/sp-li.webp" alt="張嘉仁顧問" width="244" height="240" loading="lazy">
+        <div class="sp-head"><img src="images/sp-li.webp" alt="張嘉仁顧問" width="348" height="388" loading="lazy">
           <div class="sp-id"><div class="slot">14:30 · 40 分</div><h3>張嘉仁 顧問</h3><div class="title">愛斯奎科技管理顧問工作室 創辦人暨產業顧問<br>APIAA 認證產業分析師</div></div></div>
         <div class="sp-body">
           <div class="topic"><span>主題</span>申請研發創新的資格</div>
