@@ -1,0 +1,79 @@
+[
+  {
+    "id": "IMG-001",
+    "file": "images/IMG-001.webp",
+    "section": "痛點共鳴（你是不是也……）",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "A Taiwanese small business owner in his forties sitting at an office desk in the evening, looking thoughtfully at a smartphone showing an abstract social media feed of colorful blurred shapes, a laptop and a messy stack of government application forms and folders beside him, a cup of tea going cold, warm desk lamp light against a dim navy office background, mood of being busy but unsure where to start. Warm editorial photography, soft natural window light mixed with a subtle warm amber studio glow, deep navy and warm cream color palette with a single small accent of signal orange-red, realistic, high detail, shallow depth of field, Taiwanese setting. No text, no letters, no numbers, no watermark, no logos, no brand marks on any screen or object.",
+    "caption": "老闆晚上一邊看社群一邊翻補助資料，呈現「知道該做卻不知從何開始」。",
+    "alt": "中小企業老闆夜裡在辦公桌前，一邊看手機社群數據一邊翻補助資料"
+  },
+  {
+    "id": "IMG-002",
+    "file": "images/IMG-002.webp",
+    "section": "你會帶走什麼",
+    "type": "概念",
+    "ratio": "16:9",
+    "ref": "無",
+    "prompt": "Wide shot of three adult learners in different homes shown side by side as a soft split composition, each sitting at a laptop attending an online seminar, writing notes in paper notebooks with focused smiling expressions, warm afternoon sunlight, cozy living room and small office environments, laptop screens show only abstract soft glowing video tiles with no readable content. Warm editorial photography, soft natural window light mixed with a subtle warm amber studio glow, deep navy and warm cream color palette with a single small accent of signal orange-red, realistic, high detail, shallow depth of field, Taiwanese setting. No text, no letters, no numbers, no watermark, no logos, no brand marks on any screen or object.",
+    "caption": "學員在家參加線上分享會、邊聽邊做筆記。",
+    "alt": "學員在線上會議中邊聽分享邊做筆記，桌上有筆電與筆記本"
+  },
+  {
+    "id": "IMG-003",
+    "file": "images/IMG-003.webp",
+    "section": "地點與上線方式（Zoom）",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Close still life on a wooden living room table: an open laptop displaying an abstract four-tile video conference gallery made of soft blurred silhouettes, a pair of wireless earphones, a smartphone face down, a ceramic coffee cup with gentle steam, a small potted plant, warm Saturday afternoon light streaming through a window, inviting and calm. Warm editorial photography, soft natural window light mixed with a subtle warm amber studio glow, deep navy and warm cream color palette with a single small accent of signal orange-red, realistic, high detail, shallow depth of field, Taiwanese setting. No text, no letters, no numbers, no watermark, no logos, no brand marks on any screen or object.",
+    "caption": "週六下午在家打開筆電就能參加線上會議。",
+    "alt": "客廳桌上筆電開著線上會議圖庫畫面，旁邊一杯咖啡與耳機"
+  },
+  {
+    "id": "IMG-004",
+    "file": "images/IMG-004.webp",
+    "section": "常見問題",
+    "type": "概念",
+    "ratio": "1:1",
+    "ref": "無",
+    "prompt": "Over-the-shoulder view of a friendly middle-aged Taiwanese woman raising her hand and smiling in front of a laptop during an online meeting, the laptop screen shows abstract blurred video tiles of other participants, a notebook with handwritten scribbles that are not readable, warm cream wall background, soft daylight, sense of being welcome to ask questions. Warm editorial photography, soft natural window light mixed with a subtle warm amber studio glow, deep navy and warm cream color palette with a single small accent of signal orange-red, realistic, high detail, shallow depth of field, Taiwanese setting. No text, no letters, no numbers, no watermark, no logos, no brand marks on any screen or object.",
+    "caption": "線上會議中舉手發問的溫暖情境，搭配常見問題區。",
+    "alt": "一群人在線上會議中舉手發問的溫暖情境"
+  },
+  {
+    "id": "IMG-005",
+    "file": "images/IMG-005.webp",
+    "section": "轉傳區・直式海報背景",
+    "type": "圖解背景",
+    "ratio": "4:5",
+    "ref": "nmda-group.webp（協會活動照，風格參考）",
+    "prompt": "Vertical poster background: an empty professional live streaming studio at night, a broadcast microphone on a boom arm in the foreground, a ring light and a camera on a tripod softly out of focus behind, warm amber practical lights against deep navy darkness, a small glowing red recording light, generous empty dark space in the lower third for overlaid typography. Warm editorial photography, soft natural window light mixed with a subtle warm amber studio glow, deep navy and warm cream color palette with a single small accent of signal orange-red, realistic, high detail, shallow depth of field, Taiwanese setting. No text, no letters, no numbers, no watermark, no logos, no brand marks on any screen or object.",
+    "caption": "直式海報背景：夜晚直播攝影棚與麥克風，下方留空給網頁疊字。",
+    "alt": "直式海報背景：夜晚的直播攝影棚，暖色燈光與麥克風"
+  },
+  {
+    "id": "IMG-006",
+    "file": "images/IMG-006.webp",
+    "section": "轉傳區・橫式海報背景",
+    "type": "圖解背景",
+    "ratio": "16:9",
+    "ref": "無",
+    "prompt": "Horizontal poster background: a laptop on a dark desk seen from a low three-quarter angle, its screen glowing with an abstract two-by-two grid of softly blurred warm-lit video tiles, light from the screen spilling onto the desk, deep navy surroundings with gentle amber bokeh, a small red recording dot glowing near the screen edge, wide empty dark area along the bottom for overlaid typography. Warm editorial photography, soft natural window light mixed with a subtle warm amber studio glow, deep navy and warm cream color palette with a single small accent of signal orange-red, realistic, high detail, shallow depth of field, Taiwanese setting. No text, no letters, no numbers, no watermark, no logos, no brand marks on any screen or object.",
+    "caption": "橫式海報背景：筆電上四格視訊的抽象光影，下方留空給網頁疊字。",
+    "alt": "橫式海報背景：筆電螢幕上四格視訊會議畫面的抽象光影"
+  },
+  {
+    "id": "IMG-007",
+    "file": "images/IMG-007.webp",
+    "section": "報名表單",
+    "type": "概念",
+    "ratio": "4:5",
+    "ref": "無",
+    "prompt": "Vertical close-up of a hand holding a smartphone above a cream-colored desk, the phone screen shows an abstract confirmation screen with a large green check mark icon and no readable text, a paper desk calendar with one date circled in orange-red marker with no visible numbers, a pen and a cup of tea nearby, bright cheerful morning light, feeling of having just completed a sign-up. Warm editorial photography, soft natural window light mixed with a subtle warm amber studio glow, deep navy and warm cream color palette with a single small accent of signal orange-red, realistic, high detail, shallow depth of field, Taiwanese setting. No text, no letters, no numbers, no watermark, no logos, no brand marks on any screen or object.",
+    "caption": "手機報名成功、圈起行事曆，搭配報名表單。",
+    "alt": "手機螢幕顯示報名成功畫面，旁邊放著行事曆與筆"
+  }
+]

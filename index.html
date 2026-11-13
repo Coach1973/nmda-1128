@@ -1,0 +1,766 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>11/28（六）線上分享會｜社群經營 × 政府補助 × 研發創新 × 協會展望｜中華新媒體影音發展協會</title>
+<meta name="description" content="2026/11/28（六）13:30–15:30 Zoom 線上分享會。大樹執董談社群經營、李文財談政府補助種類、張嘉仁談研發創新申請資格、Roger 說明入會資格與大禮包。主辦：中華新媒體影音發展協會；協辦：大樹教育顧問。">
+<meta property="og:title" content="11/28（六）Zoom 線上分享會｜中華新媒體影音發展協會">
+<meta property="og:description" content="兩小時、四位講師：社群經營、政府補助、研發創新資格、入會大禮包。13:15 開放進場。">
+<meta property="og:image" content="images/nmda-group.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;900&family=Noto+Sans+TC:wght@400;500;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F5F0E6; --paper-2:#ECE4D3; --ink:#13203A; --ink-2:#3B4660; --line:#D6CCB8;
+  --rec:#E0431B; --rec-dark:#B8320F; --night:#0F1626; --night-2:#1A2338; --on-night:#F3EEE3; --muted-night:#B9C0CF;
+  --ok:#1F7A4D;
+  --serif:"Noto Serif TC",serif; --sans:"Noto Sans TC",sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
+  --r:14px; --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:20px;line-height:1.75;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:var(--serif);line-height:1.25;margin:0;letter-spacing:.01em}
+h2{font-size:clamp(34px,4.4vw,52px);font-weight:900}
+h3{font-size:26px;font-weight:900}
+p{margin:0 0 .8em}
+.kicker{font-family:var(--mono);font-size:20px;letter-spacing:.12em;text-transform:uppercase;color:var(--rec-dark);display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.kicker::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--rec)}
+section{padding:96px 0}
+.lead{font-size:22px;color:var(--ink-2);max-width:40em}
+:focus-visible{outline:3px solid var(--rec);outline-offset:3px;border-radius:6px}
+
+/* ---------- top bar ---------- */
+.top{position:sticky;top:0;z-index:50;background:rgba(245,240,230,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:18px;min-height:76px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:700;font-size:20px;line-height:1.3}
+.brand img{width:44px;height:44px;border-radius:50%}
+.brand small{display:block;font-family:var(--mono);font-size:20px;color:var(--rec-dark);font-weight:500}
+.nav{margin-left:auto;display:flex;gap:6px;align-items:center}
+.nav a{text-decoration:none;font-size:20px;padding:8px 12px;border-radius:8px}
+.nav a:hover{background:var(--paper-2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:10px 26px;border-radius:999px;font:700 20px/1.2 var(--sans);text-decoration:none;cursor:pointer;border:2px solid transparent;transition:transform .15s ease,background .15s ease}
+.btn:active{transform:scale(.98)}
+.btn-rec{background:var(--rec);color:#fff}
+.btn-rec:hover{background:var(--rec-dark)}
+.btn-line{border-color:var(--ink);color:var(--ink);background:transparent}
+.btn-line:hover{background:var(--ink);color:var(--paper)}
+.menu-btn{display:none;margin-left:auto;background:none;border:2px solid var(--ink);border-radius:10px;min-height:48px;padding:6px 14px;font:700 20px var(--sans);color:var(--ink);cursor:pointer}
+.nav .btn{margin-left:8px;color:#fff}
+@media (max-width:1060px){
+  .menu-btn{display:block}
+  .nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;background:var(--paper);border-bottom:1px solid var(--line);padding:12px 20px 20px;gap:2px}
+  .nav.open{display:flex}
+  .nav a{padding:12px 10px}
+  .nav .btn{margin:10px 0 0}
+  .top-cta{display:none}
+}
+.top-cta{margin-left:0}
+
+/* ---------- hero ---------- */
+.hero{padding:28px 0 64px;background:
+  linear-gradient(var(--paper),var(--paper)) padding-box;position:relative}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center}
+.onair{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:20px;background:var(--night);color:var(--on-night);padding:4px 16px;border-radius:999px;margin-bottom:14px}
+.onair i{width:12px;height:12px;border-radius:50%;background:var(--rec);animation:blink 1.4s steps(2) infinite}
+@keyframes blink{50%{opacity:.25}}
+.hero h1{font-size:clamp(34px,3.9vw,54px);font-weight:900;line-height:1.2}
+.hero h1 .ln{display:block;white-space:nowrap}
+@media (max-width:420px){.hero h1{font-size:31px}}
+.hero h1 em{font-style:normal;color:var(--rec-dark)}
+.hero .claim{font-size:21px;margin:12px 0 14px;color:var(--ink-2)}
+.facts{list-style:none;padding:0;margin:0 0 18px;display:grid;gap:4px}
+.facts li{display:flex;gap:14px;align-items:baseline;border-bottom:1px dashed var(--line);padding-bottom:4px;line-height:1.5}
+.facts b{font-family:var(--mono);font-weight:700;min-width:3em;flex:none;color:var(--rec-dark)}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:18px}
+.countdown{display:flex;gap:10px;align-items:stretch;flex-wrap:wrap}
+.countdown .label{font-size:20px;color:var(--ink-2);width:100%}
+.cd{background:var(--night);color:var(--on-night);border-radius:12px;padding:6px 12px;min-width:78px;text-align:center;line-height:1.3}
+.cd b{display:block;font-family:var(--mono);font-size:30px;line-height:1.1}
+.cd span{font-size:20px;color:var(--muted-night)}
+.cd-state{font-size:22px;font-weight:700;background:var(--night);color:var(--on-night);padding:14px 20px;border-radius:12px}
+/* zoom gallery */
+.gallery{background:var(--night);border-radius:22px;padding:14px;box-shadow:0 30px 60px -30px rgba(15,22,38,.6)}
+.gallery-bar{display:flex;justify-content:space-between;align-items:center;color:var(--muted-night);font-family:var(--mono);font-size:20px;padding:2px 6px 12px}
+.gallery-bar .rec{color:#FF8A6B;display:flex;gap:8px;align-items:center}
+.gallery-bar .rec::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--rec)}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tile{position:relative;border-radius:12px;overflow:hidden;background:var(--night-2);aspect-ratio:5/4}
+.tile img{width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.tile.talking{outline:3px solid #F5B83D;outline-offset:-3px}
+.tile .tag{position:absolute;left:8px;bottom:8px;background:rgba(10,14,24,.78);color:#fff;font-size:20px;line-height:1.3;padding:4px 10px;border-radius:8px}
+.gallery-foot{display:flex;justify-content:center;gap:10px;padding-top:12px}
+.gallery-foot .leave{background:#B8320F;color:#fff}
+.gallery-foot span{font-size:20px;color:var(--muted-night);background:var(--night-2);border-radius:8px;padding:4px 12px}
+@media (max-width:900px){.hero .wrap{grid-template-columns:1fr}.hero{padding-top:32px}}
+
+/* ---------- strip ---------- */
+.strip{background:var(--ink);color:var(--paper);padding:20px 0;overflow:hidden}
+.strip .wrap{display:flex;flex-wrap:wrap;gap:12px 34px;justify-content:center;font-size:20px}
+.strip b{color:#F5B83D;font-family:var(--mono)}
+
+/* ---------- pain ---------- */
+.split{display:grid;grid-template-columns:1fr 1.2fr;gap:56px;align-items:start}
+.split figure{margin:0;position:sticky;top:110px}
+.split figure img{border-radius:var(--r);aspect-ratio:4/3;object-fit:cover;width:100%}
+figcaption{font-size:20px;color:var(--ink-2);margin-top:10px}
+.pains{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px}
+.pain{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.pain .n{font-family:var(--mono);color:var(--rec-dark);font-weight:700}
+.pain p{margin:6px 0 0}
+@media (max-width:900px){.split{grid-template-columns:1fr}.split figure{position:static}.pains{grid-template-columns:1fr}}
+
+/* ---------- takeaways ---------- */
+.take{background:var(--paper-2)}
+.take-hero{margin:36px 0 30px;border-radius:var(--r);overflow:hidden}
+.take-hero img{width:100%;aspect-ratio:16/7;object-fit:cover}
+.takes{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:2px solid var(--ink)}
+.takes div{padding:22px 20px 10px;border-right:1px solid var(--line)}
+.takes div:last-child{border-right:0}
+.takes .big{font-family:var(--serif);font-weight:900;font-size:52px;line-height:1;color:var(--rec-dark)}
+.takes .big small{font-size:24px}
+.takes h3{font-size:24px;margin:12px 0 6px}
+@media (max-width:900px){.takes{grid-template-columns:1fr 1fr}.takes div:nth-child(2){border-right:0}}
+@media (max-width:560px){.takes{grid-template-columns:1fr}.takes div{border-right:0;border-bottom:1px solid var(--line)}}
+
+/* ---------- rundown ---------- */
+.rundown{background:var(--night);color:var(--on-night)}
+.rundown .kicker{color:#FF9A7E}
+.rundown .lead{color:var(--muted-night)}
+.sheet{margin-top:40px;border:1px solid #2B3550;border-radius:18px;overflow:hidden}
+.row{display:grid;grid-template-columns:200px 92px 1fr auto;gap:22px;align-items:center;padding:20px 24px;border-top:1px solid #2B3550}
+.row:first-child{border-top:0}
+.row .tc{font-family:var(--mono);font-size:22px;font-weight:700;color:#F5B83D}
+.row .tc small{display:block;color:var(--muted-night);font-weight:500;font-size:20px}
+.row img{width:92px;height:92px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:2px solid #2B3550}
+.row .ph{width:92px;height:92px;border-radius:50%;display:grid;place-items:center;background:var(--night-2);border:2px dashed #3A4566;font-family:var(--mono);color:#F5B83D}
+.row h3{font-size:26px;color:#fff}
+.row p{margin:4px 0 0;color:var(--muted-night)}
+.row .len{font-family:var(--mono);background:var(--night-2);border-radius:999px;padding:4px 14px;white-space:nowrap}
+.row.warm{background:#162039}
+@media (max-width:760px){.row{grid-template-columns:80px 1fr;gap:12px 16px}.row .tc{grid-column:1/-1}.row img,.row .ph{width:80px;height:80px}.row .len{grid-column:2;justify-self:start}}
+
+/* ---------- speakers ---------- */
+.speakers-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;margin-top:40px}
+.sp{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.sp-head{display:grid;grid-template-columns:200px 1fr;gap:0}
+.sp-head img{width:200px;height:100%;min-height:250px;object-fit:cover;object-position:50% 20%}
+.sp-id{padding:22px 24px}
+.sp-id .slot{font-family:var(--mono);color:var(--rec-dark);font-weight:700}
+.sp-id h3{font-size:30px;margin:6px 0}
+.sp-id .title{color:var(--ink-2)}
+.sp-body{padding:4px 24px 24px;border-top:1px solid var(--line)}
+.topic{background:var(--paper);border-radius:10px;padding:12px 16px;margin:18px 0 14px;font-weight:700}
+.topic span{font-family:var(--mono);color:var(--rec-dark);font-weight:500;margin-right:8px}
+.sp ul{padding-left:1.1em;margin:0 0 14px}
+.sp li{margin-bottom:6px}
+.sp details{border-top:1px dashed var(--line);padding-top:10px;margin-bottom:12px}
+.sp summary{cursor:pointer;font-weight:700;color:var(--rec-dark);min-height:44px;display:flex;align-items:center}
+.sp details img{border-radius:10px;margin:10px 0;aspect-ratio:16/9;object-fit:cover;width:100%}
+.sp .more{font-weight:700;color:var(--ink);text-decoration-color:var(--rec);text-underline-offset:5px}
+@media (max-width:980px){.speakers-grid{grid-template-columns:1fr}}
+@media (max-width:560px){.sp-head{grid-template-columns:1fr}.sp-head img{width:100%;height:auto;aspect-ratio:1/1;min-height:0}}
+
+/* ---------- organizer ---------- */
+.org{background:var(--paper-2)}
+.org-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center}
+.photos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.photos img{border-radius:12px;width:100%;aspect-ratio:4/3;object-fit:cover}
+.photos img:first-child{grid-column:1/-1;aspect-ratio:16/9}
+.milestones{list-style:none;padding:0;margin:20px 0}
+.milestones li{display:grid;grid-template-columns:150px 1fr;gap:14px;padding:10px 0;border-bottom:1px solid var(--line)}
+.milestones b{font-family:var(--mono);color:var(--rec-dark)}
+.cohost{display:flex;gap:14px;flex-wrap:wrap;margin-top:12px}
+@media (max-width:900px){.org-grid{grid-template-columns:1fr}.milestones li{grid-template-columns:1fr;gap:0}}
+
+/* ---------- tickets ---------- */
+.tickets{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}
+.ticket{border-radius:20px;padding:30px;border:2px solid var(--ink);background:#fff;position:relative}
+.ticket.main{background:var(--ink);color:var(--paper)}
+.ticket .price{font-family:var(--serif);font-weight:900;font-size:56px;line-height:1.1;margin:10px 0}
+.ticket .price small{font-size:24px}
+.ticket ul{padding-left:1.1em}
+.ticket .badge{position:absolute;top:-16px;left:26px;background:var(--rec);color:#fff;padding:2px 14px;border-radius:999px;font-weight:700}
+.ticket.main .btn-rec{margin-top:8px}
+.gift{columns:2;column-gap:28px;padding-left:1.1em}
+.note{font-size:20px;color:var(--ink-2)}
+.ticket.main .note{color:#C9CFDC}
+@media (max-width:860px){.tickets{grid-template-columns:1fr}.gift{columns:1}}
+
+/* ---------- how to join ---------- */
+.steps{counter-reset:s;list-style:none;padding:0;margin:26px 0 0;display:grid;gap:14px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:56px 1fr;gap:16px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px 18px}
+.steps li::before{content:counter(s);width:48px;height:48px;border-radius:50%;background:var(--rec);color:#fff;display:grid;place-items:center;font:700 22px var(--mono)}
+.cal{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+
+/* ---------- faq ---------- */
+.faq-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:start}
+.faq details{border-bottom:1px solid var(--line);padding:6px 0}
+.faq summary{list-style:none;cursor:pointer;font-weight:700;font-size:22px;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:60px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font:700 30px var(--mono);color:var(--rec-dark);transition:transform .15s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{color:var(--ink-2);padding-right:30px}
+.faq-grid figure{margin:0;position:sticky;top:110px}
+.faq-grid figure img{border-radius:var(--r);aspect-ratio:1/1;object-fit:cover;width:100%}
+@media (max-width:900px){.faq-grid{grid-template-columns:1fr}.faq-grid figure{position:static}}
+
+/* ---------- share ---------- */
+.share{background:var(--night);color:var(--on-night)}
+.share .kicker{color:#FF9A7E}
+.posters{display:grid;grid-template-columns:.8fr 1.4fr;gap:24px;margin-top:36px;align-items:start}
+.poster{border-radius:16px;overflow:hidden;color:#fff;background:#0A0F1C;border:1px solid #2B3550}
+.poster img{width:100%;object-fit:cover}
+.poster.v img{aspect-ratio:4/5}
+.poster.h img{aspect-ratio:16/9}
+.poster .ov{padding:20px 22px;border-top:4px solid var(--rec)}
+.poster .ov .d{font-family:var(--mono);color:#F5B83D;font-weight:700}
+.poster .ov h3{color:#fff;font-size:28px;margin:4px 0}
+.poster .ov p{margin:0;color:#DCE0EA}
+.copybox{margin-top:28px;background:var(--night-2);border:1px solid #2B3550;border-radius:16px;padding:22px}
+.copybox p{white-space:pre-line;margin:0 0 16px;color:#E6E9F0}
+.share-btns{display:flex;flex-wrap:wrap;gap:12px}
+.share .btn-line{border-color:var(--on-night);color:var(--on-night)}
+.share .btn-line:hover{background:var(--on-night);color:var(--night)}
+.toast{min-height:32px;color:#9FE3B9;margin-top:10px}
+@media (max-width:860px){.posters{grid-template-columns:1fr}}
+
+/* ---------- form ---------- */
+.form-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:48px;align-items:start}
+.form-grid figure{margin:0}
+.form-grid figure img{border-radius:var(--r);aspect-ratio:4/5;object-fit:cover;width:100%}
+form{background:#fff;border:1px solid var(--line);border-radius:20px;padding:30px}
+.field{margin-bottom:18px}
+.field label,.field legend{display:block;font-weight:700;margin-bottom:6px}
+.req{color:var(--rec-dark)}
+input,select,textarea{width:100%;font:20px/1.5 var(--sans);color:var(--ink);background:var(--paper);border:2px solid var(--line);border-radius:10px;padding:12px 14px;min-height:54px}
+input:focus,select:focus,textarea:focus{border-color:var(--ink);outline:none}
+input[aria-invalid="true"],select[aria-invalid="true"]{border-color:var(--rec)}
+.hint{font-size:20px;color:var(--ink-2);margin-top:4px}
+.err{font-size:20px;color:var(--rec-dark);font-weight:700;margin-top:4px;min-height:0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+fieldset{border:0;padding:0;margin:0 0 18px}
+.radios{display:flex;flex-wrap:wrap;gap:10px}
+.radios label{display:flex;align-items:center;gap:8px;font-weight:500;background:var(--paper);border:2px solid var(--line);border-radius:10px;padding:8px 14px;min-height:52px;cursor:pointer}
+.radios input{width:22px;height:22px;min-height:0}
+.summary-err{display:none;background:#FCE8E2;border:2px solid var(--rec);border-radius:10px;padding:12px 16px;margin-bottom:18px;font-weight:700;color:var(--rec-dark)}
+.success{display:none;background:#fff;border:2px solid var(--ok);border-radius:20px;padding:30px}
+.success h3{color:var(--ok);font-size:32px}
+.success ol{padding-left:1.3em}
+@media (max-width:900px){.form-grid{grid-template-columns:1fr}.two{grid-template-columns:1fr}.form-grid figure{order:2}}
+
+/* ---------- footer ---------- */
+footer{background:var(--ink);color:var(--paper);padding:56px 0 40px}
+.foot{display:grid;grid-template-columns:1.3fr 1fr;gap:40px}
+.foot a{color:#F5D9A0}
+.foot-links{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:26px;padding-top:22px;border-top:1px solid #33405E}
+.foot-links a{color:var(--paper);text-decoration-color:var(--rec);text-underline-offset:5px}
+@media (max-width:760px){.foot{grid-template-columns:1fr}}
+.mobile-cta{display:none}
+@media (max-width:760px){
+  .mobile-cta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:40;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+  footer{padding-bottom:110px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="images/nmda-logo.webp" alt="中華新媒體影音發展協會標誌" width="44" height="44"><span>11/28 線上分享會<small>ZOOM · 13:30</small></span></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav" id="menuBtn">☰ 選單</button>
+    <nav class="nav" id="nav" aria-label="主要導覽">
+      <a href="#rundown">流程</a>
+      <a href="#speakers">講師</a>
+      <a href="#org">主辦單位</a>
+      <a href="#price">費用與會員</a>
+      <a href="#join">怎麼上線</a>
+      <a href="#faq">常見問題</a>
+      <a href="#share">轉傳</a>
+      <a class="btn btn-rec" href="#signup">立即報名</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap">
+    <div>
+      <div class="onair"><i aria-hidden="true"></i>ON AIR · 2026.11.28 SAT</div>
+      <h1 id="h1"><span class="ln">兩小時・四位講師</span><span class="ln">把<em>社群、補助、研發</em></span><span class="ln">一次講清楚</span></h1>
+      <p class="claim">中華新媒體影音發展協會 Zoom 線上分享會，同時分享協會接下來的展望。在家打開電腦或手機，就能聽到四位實戰派的經驗。</p>
+      <ul class="facts">
+        <li><b>日期</b><span>2026 年 11 月 28 日（星期六）</span></li>
+        <li><b>時間</b><span>13:15 開放進場・13:30–15:30 正式分享</span></li>
+        <li><b>地點</b><span>Zoom 線上會議（報名後寄送連結）</span></li>
+        <li><b>費用</b><span>免費參加</span></li>
+      </ul>
+      <div class="cta-row">
+        <a class="btn btn-rec" href="#signup">立即報名</a>
+        <a class="btn btn-line" href="#rundown">看分享流程</a>
+      </div>
+      <div class="countdown" id="countdown" aria-live="polite">
+        <span class="label">距離 13:15 開放進場還有</span>
+        <div class="cd"><b id="cdD">--</b><span>天</span></div>
+        <div class="cd"><b id="cdH">--</b><span>時</span></div>
+        <div class="cd"><b id="cdM">--</b><span>分</span></div>
+        <div class="cd"><b id="cdS">--</b><span>秒</span></div>
+      </div>
+    </div>
+    <div class="gallery" aria-label="四位講師">
+      <div class="gallery-bar"><span>Zoom · 圖庫檢視</span><span class="rec">REC</span></div>
+      <div class="tiles">
+        <div class="tile talking"><img src="images/sp-wu.webp" alt="大樹教練吳大樹" width="600" height="600"><span class="tag">大樹執董</span></div>
+        <div class="tile"><img src="images/sp-li.webp" alt="李文財名譽理事長" width="244" height="240"><span class="tag">李文財</span></div>
+        <div class="tile"><img src="images/sp-zhang.webp" alt="張嘉仁顧問" width="750" height="1000"><span class="tag">張嘉仁</span></div>
+        <div class="tile"><img src="images/sp-roger.webp" alt="羅爵 Roger" width="640" height="782"><span class="tag">Roger 羅爵</span></div>
+      </div>
+      <div class="gallery-foot"><span>麥克風</span><span>視訊</span><span>聊天室</span><span class="leave">離開</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="strip"><div class="wrap">
+  <span><b>13:15</b> 開放進場</span><span><b>40 分</b> 社群經營</span><span><b>20 分</b> 政府補助種類</span><span><b>40 分</b> 研發創新資格</span><span><b>15 分</b> 會員資格與大禮包</span>
+</div></div>
+
+<!-- PAIN -->
+<section aria-labelledby="pain-h">
+  <div class="wrap split">
+    <figure>
+      <img data-slot="IMG-001" src="images/wu-stage.webp" alt="中小企業老闆夜裡在辦公桌前，一邊看手機社群數據一邊翻補助資料" width="640" height="426" loading="lazy">
+      <figcaption>經營事業，常常卡在同樣幾件事上。</figcaption>
+    </figure>
+    <div>
+      <div class="kicker">你是不是也……</div>
+      <h2 id="pain-h">知道該做，卻不知道從哪裡開始？</h2>
+      <div class="pains">
+        <div class="pain"><span class="n">01</span><p>社群天天發文，按讚的都是朋友，生意卻沒有因此變多。</p></div>
+        <div class="pain"><span class="n">02</span><p>聽說政府有很多補助，但名稱一大串，不知道哪一個適合自己。</p></div>
+        <div class="pain"><span class="n">03</span><p>公司其實有在研發、改良產品，卻不確定自己夠不夠格申請研發創新計畫。</p></div>
+        <div class="pain"><span class="n">04</span><p>想認識一群做新媒體、做影音的夥伴，卻找不到可以一起合作的地方。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TAKEAWAYS -->
+<section class="take" aria-labelledby="take-h">
+  <div class="wrap">
+    <div class="kicker">你會帶走什麼</div>
+    <h2 id="take-h">一個下午，四份可以直接用的答案</h2>
+    <div class="take-hero"><img data-slot="IMG-002" src="images/nmda-class.webp" alt="學員在線上會議中邊聽分享邊做筆記，桌上有筆電與筆記本" width="1000" height="564" loading="lazy"></div>
+    <div class="takes">
+      <div><div class="big">40<small> 分</small></div><h3>社群經營心法</h3><p>培訓 27 年、6,000+ 場演講的大樹執董，談社群怎麼經營才會長出信任。</p></div>
+      <div><div class="big">20<small> 分</small></div><h3>政府補助地圖</h3><p>李文財名譽理事長整理政府補助的種類，先看懂自己可以往哪裡找。</p></div>
+      <div><div class="big">40<small> 分</small></div><h3>研發創新資格</h3><p>輔導 200+ 家企業的張嘉仁顧問，說明申請研發創新需要哪些條件。</p></div>
+      <div><div class="big">15<small> 分</small></div><h3>入會資格與大禮包</h3><p>創會長 Roger 說明加入協會的資格、會員權益與入會禮。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- RUNDOWN -->
+<section class="rundown" id="rundown" aria-labelledby="run-h">
+  <div class="wrap">
+    <div class="kicker">分享流程 · RUNDOWN</div>
+    <h2 id="run-h">11/28（六）節目表</h2>
+    <p class="lead">13:15 先進場測試聲音和畫面，13:30 準時開始。每一段講多久都寫在這裡。</p>
+    <div class="sheet">
+      <div class="row warm"><div class="tc">13:15–13:30<small>預備進場</small></div><div class="ph" aria-hidden="true">ZOOM</div><div><h3>開放進場・測試聲音與畫面</h3><p>點報名後收到的 Zoom 連結進入，改好顯示名稱，等待開始。</p></div><span class="len">15 分</span></div>
+      <div class="row"><div class="tc">13:30–14:10<small>第 1 段</small></div><img src="images/sp-wu.webp" alt="大樹執董" width="600" height="600" loading="lazy"><div><h3>大樹執董：如何經營社群</h3><p>吳大樹｜大樹教育顧問創辦人、BNI 大台南南區執行董事</p></div><span class="len">40 分</span></div>
+      <div class="row"><div class="tc">14:10–14:30<small>第 2 段</small></div><img src="images/sp-li.webp" alt="李文財" width="244" height="240" loading="lazy"><div><h3>李文財：政府補助的種類</h3><p>高雄市創新創業協會名譽理事長、信保基金顧問</p></div><span class="len">20 分</span></div>
+      <div class="row"><div class="tc">14:30–15:10<small>第 3 段</small></div><img src="images/sp-zhang.webp" alt="張嘉仁" width="750" height="1000" loading="lazy"><div><h3>張嘉仁：申請研發創新的資格</h3><p>愛斯奎科技管理顧問工作室創辦人、APIAA 認證產業分析師</p></div><span class="len">40 分</span></div>
+      <div class="row"><div class="tc">15:10–15:25<small>第 4 段</small></div><img src="images/sp-roger.webp" alt="Roger 羅爵" width="640" height="782" loading="lazy"><div><h3>Roger：加入會員資格和大禮包</h3><p>中華新媒體影音發展協會創會長／副理事長</p></div><span class="len">15 分</span></div>
+      <div class="row warm"><div class="tc">15:25–15:30<small>收尾</small></div><img src="images/nmda-logo.webp" alt="協會標誌" width="256" height="256" loading="lazy"><div><h3>協會展望・線上合照</h3><p>分享中華新媒體影音發展協會接下來的方向，一起開鏡頭截圖留念。</p></div><span class="len">5 分</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- SPEAKERS -->
+<section id="speakers" aria-labelledby="sp-h">
+  <div class="wrap">
+    <div class="kicker">講師介紹</div>
+    <h2 id="sp-h">四位講師，四種實戰經驗</h2>
+    <p class="lead">資料整理自每位講師的個人介紹網頁，點「看完整介紹」可以看到更多經歷與照片。</p>
+    <div class="speakers-grid">
+
+      <article class="sp">
+        <div class="sp-head"><img src="images/sp-wu.webp" alt="大樹教練吳大樹" width="600" height="600" loading="lazy">
+          <div class="sp-id"><div class="slot">13:30 · 40 分</div><h3>吳大樹 大樹執董</h3><div class="title">大樹教育顧問 創辦人<br>BNI 大台南南區 執行董事</div></div></div>
+        <div class="sp-body">
+          <div class="topic"><span>主題</span>如何經營社群</div>
+          <ul>
+            <li>投入培訓業 27 年，演講超過 6,000 場、受益學員 10 萬+ 人次</li>
+            <li>2007 年創立海餅乾俱樂部，2026 年發起 AI 百人導師團隊</li>
+            <li>服務超過 200 家企業與機構，專長有效溝通、團隊領導與零基礎學 AI</li>
+          </ul>
+          <details><summary>看完整介紹</summary>
+            <img src="images/wu-forum.webp" alt="2026 AI 微型論壇台南場" width="640" height="360">
+            <p>足跡遍及台灣、新加坡、馬來西亞與中國大陸。2013 年起把演講變成公益，「大樹小講．無話不談」系列至今；2019 年為蔦松藝術高中公益巡講 21 場，籌得 130 餘萬元建設基金。現任榮樹下 Podcast 創辦・主持、乾淨世界獨家頻道簽約作者。</p>
+          </details>
+          <a class="more" href="https://event.bymyway.com/curated/coachwu/" target="_blank" rel="noopener">大樹教練個人網頁 ↗</a>
+        </div>
+      </article>
+
+      <article class="sp">
+        <div class="sp-head"><img src="images/sp-li.webp" alt="李文財名譽理事長" width="244" height="240" loading="lazy">
+          <div class="sp-id"><div class="slot">14:10 · 20 分</div><h3>李文財 名譽理事長</h3><div class="title">高雄市創新創業協會 名譽理事長<br>全國創新創業總會 南部地區委員會 區會長</div></div></div>
+        <div class="sp-body">
+          <div class="topic"><span>主題</span>政府補助的種類</div>
+          <ul>
+            <li>2025 年 7 月受聘中小企業信用保證基金「信保顧問」</li>
+            <li>2026 年 9 月列名高雄市青年局「創業導師顧問團」</li>
+            <li>2015 年任高雄市青年創業協會第 18 屆理事長，青創陪跑十餘年</li>
+          </ul>
+          <details><summary>看完整介紹</summary>
+            <img src="images/li-accel.webp" alt="高雄市青年局創業能量加速器啟動" width="705" height="470">
+            <p>2004 年創立以諾科技，從 LED 商業照明做到太陽能光電規劃；現任聯碩能源董事、雲智永續發展顧問負責人。長期串聯經濟部中小企業處、大學育成中心、信保基金與市府青年局資源，2016 年在福州設立台創星秀創業基地。</p>
+          </details>
+          <a class="more" href="https://event.bymyway.com/curated/li-wen-cai/" target="_blank" rel="noopener">李文財個人網頁 ↗</a>
+        </div>
+      </article>
+
+      <article class="sp">
+        <div class="sp-head"><img src="images/sp-zhang.webp" alt="張嘉仁顧問" width="750" height="1000" loading="lazy">
+          <div class="sp-id"><div class="slot">14:30 · 40 分</div><h3>張嘉仁 顧問</h3><div class="title">愛斯奎科技管理顧問工作室 創辦人暨產業顧問<br>APIAA 認證產業分析師</div></div></div>
+        <div class="sp-body">
+          <div class="topic"><span>主題</span>申請研發創新的資格</div>
+          <ul>
+            <li>金屬工業研究發展中心 20 年：研發工程師一路做到計畫主持人</li>
+            <li>累計輔導 200+ 家中小企業建立研發創新機制</li>
+            <li>專長 SBIR、SIIR 等政府研發補助評估與計畫書撰寫，並結合 AI 協作</li>
+          </ul>
+          <details><summary>看完整介紹</summary>
+            <img src="images/zhang-interview.webp" alt="張嘉仁顧問接受聞聲日日秀專訪" width="1000" height="563">
+            <p>逢甲大學電子工程系、義守大學管理研究所碩士。著有《非學不可的「情報力」》《創新與專利管理》及 10 本產業研究專題報告。現任台灣商業創新交流策進會常務理事、ESGA 協會教育訓練副主委、高雄市青年局創業諮詢專家，也在工研院、資策會與多所大學授課。</p>
+          </details>
+          <a class="more" href="https://event.bymyway.com/curated/zhang-jiaren/" target="_blank" rel="noopener">張嘉仁個人網頁 ↗</a>
+        </div>
+      </article>
+
+      <article class="sp">
+        <div class="sp-head"><img src="images/sp-roger.webp" alt="羅爵 Roger" width="640" height="782" loading="lazy">
+          <div class="sp-id"><div class="slot">15:10 · 15 分</div><h3>羅爵 Roger</h3><div class="title">中華新媒體影音發展協會 創會長／副理事長<br>時尚爵士數位影音 總經理</div></div></div>
+        <div class="sp-body">
+          <div class="topic"><span>主題</span>加入會員資格和大禮包</div>
+          <ul>
+            <li>從夜市唱著賣自有品牌麥克風起家，打造台中新媒體孵化製作基地</li>
+            <li>製作 MV、全國歌唱賽事、會議與帶貨直播，YouTube 頻道 141 部作品</li>
+            <li>2026 年推動協會完成全國性人民團體立案，10/31 於台中舉行啟動大會</li>
+          </ul>
+          <details><summary>看完整介紹</summary>
+            <img src="images/roger-studio.webp" alt="時尚爵士新媒體孵化製作基地" width="1000" height="562">
+            <p>本名謝志賓，彰化起家、深耕台中。基地提供場地租賃、棚內外攝影剪輯、會議與帶貨直播、歌唱課程、圓夢單曲製作與企業動畫六大服務；服務過光陽機車、白蘭氏、PUMA 螢光夜跑等品牌。長期為慈善歌唱賽、社團與客家庄留下影像。</p>
+          </details>
+          <a class="more" href="https://event.bymyway.com/curated/roger-luo/" target="_blank" rel="noopener">Roger 個人網頁 ↗</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ORGANIZER -->
+<section class="org" id="org" aria-labelledby="org-h">
+  <div class="wrap org-grid">
+    <div>
+      <div class="kicker">主辦與協辦</div>
+      <h2 id="org-h">中華新媒體<br>影音發展協會</h2>
+      <p class="lead" style="margin-top:14px">讓人才有舞台、企業有方法、合作有結果。協會串聯影音製作、AI 工具、直播與商業資源，為中小企業打造可持續的新媒體能力。</p>
+      <ul class="milestones">
+        <li><b>約 2021 起</b><span>深耕新媒體孵化與製作實務，整合六大服務</span></li>
+        <li><b>2026.06.29</b><span>完成全國性人民團體立案（立案字號 1150028673）</span></li>
+        <li><b>2026.10.31</b><span>台中啟動大會：授證、論壇、跨界簽約</span></li>
+        <li><b>2026.11.28</b><span>本場 Zoom 線上分享會，談協會接下來的展望</span></li>
+      </ul>
+      <p><b>主辦：</b>中華新媒體影音發展協會　<b>協辦：</b>大樹教育顧問</p>
+      <div class="cohost">
+        <a class="btn btn-line" href="https://event.bymyway.com/curated/nmda/" target="_blank" rel="noopener">協會官網 ↗</a>
+        <a class="btn btn-line" href="https://www.bymyway.com/" target="_blank" rel="noopener">大樹教育顧問 ↗</a>
+      </div>
+    </div>
+    <div class="photos">
+      <img src="images/nmda-group.webp" alt="協會夥伴交流活動大合照" width="1000" height="750" loading="lazy">
+      <img src="images/roger-share.webp" alt="協會成立活動上的分享" width="750" height="1000" loading="lazy">
+      <img src="images/nmda-cert.webp" alt="全國性人民團體立案證書" width="520" height="702" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- PRICE -->
+<section id="price" aria-labelledby="price-h">
+  <div class="wrap">
+    <div class="kicker">費用與會員方案</div>
+    <h2 id="price-h">分享會免費，想加入協會再看這裡</h2>
+    <div class="tickets">
+      <div class="ticket main">
+        <span class="badge">本場</span>
+        <h3 style="color:#fff">11/28 Zoom 線上分享會</h3>
+        <div class="price">免費</div>
+        <ul>
+          <li>2026/11/28（六）13:30–15:30，13:15 開放進場</li>
+          <li>四位講師完整分享＋協會展望</li>
+          <li>報名後寄送 Zoom 連結</li>
+        </ul>
+        <a class="btn btn-rec" href="#signup">立即報名</a>
+      </div>
+      <div class="ticket">
+        <h3>協會 VIP 年度會員</h3>
+        <div class="price">3,600<small> 元／年</small></div>
+        <ul>
+          <li>約 12 次專業課程、至少 2 次會員餐敘、至少 1 次會員旅遊</li>
+          <li>講師合作、新媒體案件媒合、青年創就業協助</li>
+          <li>企業會員：年費 2,000 元；一次繳三年 6,000 元</li>
+        </ul>
+        <p style="font-weight:700;margin-bottom:4px">入會禮任選 1 項，例如：</p>
+        <ul class="gift">
+          <li>企業訪談專業影片 1 支</li>
+          <li>精釀果醋 1 瓶</li>
+          <li>淘金咖啡豆 1 包</li>
+          <li>虎克船長檸檬紅茶禮盒</li>
+          <li>金將卡拉 OK 設備 9 折券</li>
+          <li>美樂家純植精油 15ml</li>
+        </ul>
+        <p class="note">完整禮品清單與入會資格，Roger 會在 15:10 那一段說明；內容以協會最新公告為準。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- JOIN -->
+<section id="join" class="take" aria-labelledby="join-h">
+  <div class="wrap split">
+    <figure>
+      <img data-slot="IMG-003" src="images/roger-studio.webp" alt="客廳桌上筆電開著線上會議圖庫畫面，旁邊一杯咖啡與耳機" width="1000" height="562" loading="lazy">
+      <figcaption>不用出門，電腦或手機都能參加。</figcaption>
+    </figure>
+    <div>
+      <div class="kicker">地點與上線方式</div>
+      <h2 id="join-h">Zoom 線上會議，四步就能進場</h2>
+      <ol class="steps">
+        <li><div><b>填寫下方報名表</b><br>留下姓名、手機與 Email。</div></li>
+        <li><div><b>活動前收到 Zoom 連結</b><br>主辦單位會用 Email 寄出會議連結。</div></li>
+        <li><div><b>先裝好 Zoom</b><br>手機請先下載 Zoom App；電腦可以直接用瀏覽器開啟。</div></li>
+        <li><div><b>13:15 進場測試</b><br>顯示名稱改成「姓名＋公司或職稱」，方便會後交流。</div></li>
+      </ol>
+      <div class="cal">
+        <a class="btn btn-rec" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=11%2F28%20Zoom%20%E7%B7%9A%E4%B8%8A%E5%88%86%E4%BA%AB%E6%9C%83%EF%BD%9C%E4%B8%AD%E8%8F%AF%E6%96%B0%E5%AA%92%E9%AB%94%E5%BD%B1%E9%9F%B3%E7%99%BC%E5%B1%95%E5%8D%94%E6%9C%83&amp;dates=20261128T051500Z%2F20261128T073000Z&amp;details=13%3A15%20%E9%96%8B%E6%94%BE%E9%80%B2%E5%A0%B4%EF%BC%8C13%3A30-15%3A30%20%E6%AD%A3%E5%BC%8F%E5%88%86%E4%BA%AB%E3%80%82Zoom%20%E9%80%A3%E7%B5%90%E5%A0%B1%E5%90%8D%E5%BE%8C%E5%AF%84%E9%80%81%E3%80%82&amp;location=Zoom%20%E7%B7%9A%E4%B8%8A">加入 Google 日曆</a>
+        <button class="btn btn-line" type="button" id="icsBtn">下載手機行事曆（.ics）</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" aria-labelledby="faq-h">
+  <div class="wrap faq-grid">
+    <div class="faq">
+      <div class="kicker">常見問題</div>
+      <h2 id="faq-h" style="margin-bottom:20px">報名前大家最常問的</h2>
+      <details><summary>參加要錢嗎？</summary><p>本場 Zoom 線上分享會免費參加。若想加入協會，VIP 年度會員為 3,600 元／年、企業會員年費 2,000 元，詳細內容由 Roger 在 15:10 說明，以協會最新公告為準。</p></details>
+      <details><summary>幾點開始？可以晚一點進去嗎？</summary><p>13:15 開放進場，13:30 準時開始，15:30 結束。可以中途進場，但建議 13:15 先進來測試聲音和畫面。</p></details>
+      <details><summary>Zoom 連結什麼時候會收到？</summary><p>報名完成後，主辦單位會在活動前把 Zoom 連結寄到你留下的 Email。若活動前一天還沒收到，請用 LINE 聯絡 Roger（ID：mrbin7763）。</p></details>
+      <details><summary>一定要開鏡頭嗎？</summary><p>不強制。聽講時可以關鏡頭；最後 15:25 的線上合照，歡迎開鏡頭一起留念。</p></details>
+      <details><summary>不是協會會員可以參加嗎？</summary><p>可以，任何對社群經營、政府補助、研發創新或新媒體有興趣的朋友都歡迎。</p></details>
+      <details><summary>可以邀請朋友一起來嗎？</summary><p>歡迎！請朋友各自填一份報名表，才能收到 Zoom 連結；也可以直接用下方「轉傳」區分享。</p></details>
+      <details><summary>會有錄影或講義嗎？</summary><p>是否提供錄影與講義，將由主辦單位另行公告；建議準時上線聽完整分享。</p></details>
+    </div>
+    <figure>
+      <img data-slot="IMG-004" src="images/nmda-women.webp" alt="一群人在線上會議中舉手發問的溫暖情境" width="1000" height="662" loading="lazy">
+      <figcaption>還有其他問題？LINE 洽詢 Roger：mrbin7763</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- SHARE -->
+<section class="share" id="share" aria-labelledby="share-h">
+  <div class="wrap">
+    <div class="kicker">轉傳給朋友</div>
+    <h2 id="share-h">好東西，轉給正需要的人</h2>
+    <div class="posters">
+      <div class="poster v">
+        <img data-slot="IMG-005" src="images/nmda-group.webp" alt="直式海報背景：夜晚的直播攝影棚，暖色燈光與麥克風" width="1000" height="750" loading="lazy">
+        <div class="ov"><div class="d">11/28（六）13:30–15:30 · ZOOM</div><h3>社群 × 補助 × 研發<br>四位講師線上分享會</h3><p>免費參加｜中華新媒體影音發展協會</p></div>
+      </div>
+      <div class="poster h">
+        <img data-slot="IMG-006" src="images/roger-group.webp" alt="橫式海報背景：筆電螢幕上四格視訊會議畫面的抽象光影" width="640" height="480" loading="lazy">
+        <div class="ov"><div class="d">2026.11.28 SAT · 13:15 開放進場</div><h3>兩小時，把社群、補助、研發一次講清楚</h3><p>大樹執董・李文財・張嘉仁・Roger｜免費線上參加</p></div>
+      </div>
+    </div>
+    <div class="copybox">
+      <p id="shareText">【11/28（六）免費 Zoom 線上分享會】
+13:30–15:30，四位講師一次講清楚：大樹執董談社群經營、李文財談政府補助種類、張嘉仁談研發創新申請資格、Roger 說明協會入會資格與大禮包。
+主辦：中華新媒體影音發展協會／協辦：大樹教育顧問
+報名連結：</p>
+      <div class="share-btns">
+        <button class="btn btn-rec" type="button" id="shareBtn">分享這個活動</button>
+        <a class="btn btn-line" id="lineShare" target="_blank" rel="noopener" href="#">傳到 LINE</a>
+        <a class="btn btn-line" id="fbShare" target="_blank" rel="noopener" href="#">分享到 Facebook</a>
+        <button class="btn btn-line" type="button" id="copyBtn">複製文案＋連結</button>
+      </div>
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<!-- SIGNUP -->
+<section id="signup" aria-labelledby="su-h">
+  <div class="wrap form-grid">
+    <div>
+      <div class="kicker">報名表單</div>
+      <h2 id="su-h">留下資料，Zoom 連結寄給你</h2>
+      <p class="lead" style="margin:14px 0 24px">填好按送出就完成報名。活動前會把 Zoom 連結寄到你的 Email。</p>
+      <figure>
+        <img data-slot="IMG-007" src="images/roger-share.webp" alt="手機螢幕顯示報名成功畫面，旁邊放著行事曆與筆" width="750" height="1000" loading="lazy">
+      </figure>
+    </div>
+    <div>
+      <form data-works-form="nmda-1128" id="signupForm" novalidate>
+        <div class="summary-err" id="sumErr" role="alert" tabindex="-1"></div>
+        <div class="field"><label for="f-name">姓名 <span class="req">*</span></label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required>
+          <div class="err" id="e-name"></div></div>
+        <div class="two">
+          <div class="field"><label for="f-phone">手機 <span class="req">*</span></label>
+            <input id="f-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="0912345678" required pattern="09\d{8}">
+            <div class="hint">10 碼，09 開頭</div><div class="err" id="e-phone"></div></div>
+          <div class="field"><label for="f-email">Email <span class="req">*</span></label>
+            <input id="f-email" name="email" type="email" autocomplete="email" required>
+            <div class="hint">Zoom 連結會寄到這裡</div><div class="err" id="e-email"></div></div>
+        </div>
+        <div class="two">
+          <div class="field"><label for="f-company">公司／單位與職稱</label>
+            <input id="f-company" name="company" type="text" autocomplete="organization"></div>
+          <div class="field"><label for="f-people">同行人數（含自己）</label>
+            <select id="f-people" name="people"><option>1</option><option>2</option><option>3</option><option>4</option><option>5 人以上</option></select></div>
+        </div>
+        <fieldset><legend>是否已是協會會員？</legend>
+          <div class="radios">
+            <label><input type="radio" name="member" value="已是會員">已是會員</label>
+            <label><input type="radio" name="member" value="還不是，想了解" checked>還不是，想了解</label>
+          </div></fieldset>
+        <div class="field"><label for="f-src">從哪裡知道這場分享會？ <span class="req">*</span></label>
+          <select id="f-src" name="source" required>
+            <option value="">請選擇</option><option>LINE 群組／朋友轉傳</option><option>Facebook</option><option>協會官網</option><option>大樹教育顧問</option><option>講師邀請</option><option>其他</option>
+          </select><div class="err" id="e-src"></div></div>
+        <div class="field"><label for="f-note">想問講師的問題或備註</label>
+          <textarea id="f-note" name="note" rows="3"></textarea></div>
+        <button class="btn btn-rec" type="submit" style="width:100%">送出報名</button>
+      </form>
+      <div class="success" id="success" tabindex="-1" role="status">
+        <h3>報名成功！</h3>
+        <p><b id="okName"></b>，謝謝你報名 11/28（六）Zoom 線上分享會。接下來：</p>
+        <ol>
+          <li>活動前請留意 Email，Zoom 連結會寄到 <b id="okMail"></b>。</li>
+          <li>先把活動加入行事曆：<a href="#join">回到「加入 Google 日曆」</a>。</li>
+          <li>11/28 13:15 進場測試聲音和畫面，13:30 準時開始。</li>
+          <li>有任何問題，LINE 洽詢 Roger：<b>mrbin7763</b>（電話 0909-018870）。</li>
+        </ol>
+        <button class="btn btn-line" type="button" id="againBtn">再幫朋友報名一位</button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <h3 style="font-size:28px;margin-bottom:10px">11/28（六）Zoom 線上分享會</h3>
+        <p>2026/11/28（星期六）13:15 開放進場・13:30–15:30<br>主辦：<a href="https://event.bymyway.com/curated/nmda/" target="_blank" rel="noopener">中華新媒體影音發展協會</a>　協辦：<a href="https://www.bymyway.com/" target="_blank" rel="noopener">大樹教育顧問</a></p>
+      </div>
+      <div>
+        <p>活動洽詢：Roger 羅爵<br>LINE ID：mrbin7763　電話：0909-018870<br>協會會址：台中市西區台灣大道二段 2 號 18 樓之 1</p>
+      </div>
+    </div>
+    <div class="foot-links">
+      <a href="https://www.tava-ai.com/" target="_blank" rel="noopener">本網頁由 TAVA AI 製作</a>
+      <a href="https://www.bymyway.com/" target="_blank" rel="noopener">出品人 大樹教練</a>
+      <a href="https://event.bymyway.com/curated/rongtree/" target="_blank" rel="noopener">友善連結 榮樹下</a>
+      <a href="https://event.bymyway.com/curated/skyteam/" target="_blank" rel="noopener">顧問師天團・人才軍火庫</a>
+    </div>
+  </div>
+</footer>
+<a class="btn btn-rec mobile-cta" href="#signup">立即報名・免費</a>
+
+<script>
+(function(){
+  // menu
+  var mb=document.getElementById('menuBtn'),nav=document.getElementById('nav');
+  mb.addEventListener('click',function(){var o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
+  nav.addEventListener('click',function(e){if(e.target.tagName==='A'){nav.classList.remove('open');mb.setAttribute('aria-expanded','false')}});
+
+  // countdown (Asia/Taipei)
+  var doors=Date.parse('2026-11-28T13:15:00+08:00'),start=Date.parse('2026-11-28T13:30:00+08:00'),end=Date.parse('2026-11-28T15:30:00+08:00');
+  var box=document.getElementById('countdown');
+  function pad(n){return n<10?'0'+n:''+n}
+  function tick(){
+    var now=Date.now();
+    if(now>=end){box.innerHTML='<div class="cd-state">分享會已圓滿結束，感謝大家參與！</div>';return clearInterval(t)}
+    if(now>=start){box.innerHTML='<div class="cd-state">分享會進行中（13:30–15:30），用報名信裡的 Zoom 連結進場</div>';return}
+    if(now>=doors){box.innerHTML='<div class="cd-state">已開放進場，13:30 正式開始</div>';return}
+    var s=Math.floor((doors-now)/1000);
+    document.getElementById('cdD').textContent=Math.floor(s/86400);
+    document.getElementById('cdH').textContent=pad(Math.floor(s%86400/3600));
+    document.getElementById('cdM').textContent=pad(Math.floor(s%3600/60));
+    document.getElementById('cdS').textContent=pad(s%60);
+  }
+  var t=setInterval(tick,1000);tick();
+
+  // ics
+  document.getElementById('icsBtn').addEventListener('click',function(){
+    var ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//NMDA//1128//ZH','BEGIN:VEVENT','UID:nmda-1128@event.bymyway.com','DTSTAMP:20261101T000000Z','DTSTART:20261128T051500Z','DTEND:20261128T073000Z','SUMMARY:11/28 Zoom 線上分享會｜中華新媒體影音發展協會','DESCRIPTION:13:15 開放進場，13:30-15:30 正式分享。Zoom 連結報名後寄送。','LOCATION:Zoom 線上','END:VEVENT','END:VCALENDAR'].join('\r\n');
+    var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));a.download='nmda-1128.ics';document.body.appendChild(a);a.click();a.remove();
+  });
+
+  // share
+  var url=location.href.split('#')[0];
+  var text=document.getElementById('shareText').textContent.trim();
+  var full=text+url;
+  document.getElementById('lineShare').href='https://social-plugins.line.me/lineit/share?url='+encodeURIComponent(url)+'&text='+encodeURIComponent(text);
+  document.getElementById('fbShare').href='https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(url);
+  var toast=document.getElementById('toast');
+  function copy(){
+    function done(){toast.textContent='已複製文案和連結，可以直接貼給朋友。'}
+    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(full).then(done,fallback)}else fallback();
+    function fallback(){var ta=document.createElement('textarea');ta.value=full;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done()}catch(e){toast.textContent='請長按上方文字手動複製。'}ta.remove()}
+  }
+  document.getElementById('copyBtn').addEventListener('click',copy);
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){navigator.share({title:'11/28 Zoom 線上分享會',text:text,url:url}).catch(function(){})}else copy();
+  });
+
+  // form
+  var f=document.getElementById('signupForm'),sum=document.getElementById('sumErr'),ok=document.getElementById('success');
+  var rules=[
+    ['f-name','e-name',function(v){return v.trim()?'':'請填寫姓名'}],
+    ['f-phone','e-phone',function(v){v=v.replace(/[\s-]/g,'');return !v?'請填寫手機號碼':(/^09\d{8}$/.test(v)?'':'手機號碼要是 09 開頭的 10 碼數字')}],
+    ['f-email','e-email',function(v){return !v.trim()?'請填寫 Email':(/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim())?'':'Email 格式不正確')}],
+    ['f-src','e-src',function(v){return v?'':'請選擇從哪裡知道這場分享會'}]
+  ];
+  function check(r){var el=document.getElementById(r[0]),m=r[2](el.value);document.getElementById(r[1]).textContent=m;el.setAttribute('aria-invalid',m?'true':'false');if(m)el.setAttribute('aria-describedby',r[1]);return m}
+  rules.forEach(function(r){var el=document.getElementById(r[0]);el.addEventListener('blur',function(){if(el.value)check(r)});el.addEventListener('input',function(){if(el.getAttribute('aria-invalid')==='true')check(r)})});
+  f.addEventListener('submit',function(e){
+    var errs=rules.map(check).filter(Boolean);
+    if(errs.length){e.preventDefault();sum.style.display='block';sum.innerHTML='還有 '+errs.length+' 個欄位需要修正：'+errs.join('、');sum.focus();return}
+    e.preventDefault();
+    sum.style.display='none';
+    document.getElementById('f-phone').value=document.getElementById('f-phone').value.replace(/[\s-]/g,'');
+    document.getElementById('okName').textContent=document.getElementById('f-name').value.trim();
+    document.getElementById('okMail').textContent=document.getElementById('f-email').value.trim();
+    f.dispatchEvent(new CustomEvent('works:submitted',{bubbles:true}));
+    f.style.display='none';ok.style.display='block';ok.focus();
+  });
+  document.getElementById('againBtn').addEventListener('click',function(){f.reset();ok.style.display='none';f.style.display='block';document.getElementById('f-name').focus()});
+})();
+</script>
+</body>
+</html>
